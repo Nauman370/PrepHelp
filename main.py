@@ -7,12 +7,14 @@ main=tk.Tk()
 main.geometry("800x600")
 style=ttk.Style()
 style.theme_use('clam')
-print(style.theme_names())
 style.configure("T.TFrame",background="light blue")
+
 top_frame=ttk.Frame(main,style="T.TFrame")
 top_frame.pack(side="top",fill="x")
+style.configure("T.Label")
+title_label=ttk.Label(top_frame)
+
 hours_label=ttk.Label(top_frame)
-style.configure("T.Frame",bg="green")
 switch=tk.BooleanVar(value=False)
 def theme_switch():
     if switch.get():
