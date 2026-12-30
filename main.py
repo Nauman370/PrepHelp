@@ -9,9 +9,7 @@ print(style.theme_names())
 top_frame=ttk.Frame(main)
 top_frame.pack(side="top")
 hours_label=ttk.Label(top_frame)
-
-
-theme_button=ttk.Button(top_frame)
+theme_button=ttk.Button(top_frame,text="Switch Theme")
 theme_button.pack(side="right")
 theme_button=ttk.Button
 
