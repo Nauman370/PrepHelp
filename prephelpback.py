@@ -12,8 +12,9 @@ database_path = os.path.join(base_dir, "backend.db")
 def main():
     with sqlite3.connect(database_path)as database:
         cursor=database.cursor()
-        cursor.execute(""" CREATE TABLE IF NOT EXISTS 
-
-        
-        
+        cursor.execute(""" CREATE TABLE IF NOT EXISTS hours(
+        id INTEGER PRIMARY KEY
+        date TEXT
+        subjects TEXT
+        hours REAL
         """)
