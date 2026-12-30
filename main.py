@@ -32,7 +32,7 @@ theme_button=ttk.Checkbutton(top_frame,text="Switch Theme",variable=switch,comma
 theme_button.pack(side="right")
 theme_button=ttk.Button
 notebook=ttk.Notebook(main)
-
+notebook.pack(fill="x",side="top")
 timertab=ttk.Frame(notebook)
 goalstab=ttk.Frame(notebook)
 
