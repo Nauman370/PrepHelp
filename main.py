@@ -15,5 +15,13 @@ theme_button=ttk.Button(top_frame,text="Switch Theme")
 
 theme_button.pack(side="right")
 theme_button=ttk.Button
+notebook=ttk.Notebook(main)
+notebook.pack(fill="x",padx=20,pady=30,expand=True)
+
+timertab=ttk.Frame(notebook)
+goalstab=ttk.Frame(notebook)
+
+notebook.add(timertab,text="Timer")
+notebook.add(goalstab,text="Plan")
 
 main.mainloop()
