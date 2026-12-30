@@ -13,7 +13,7 @@ hours_label=ttk.Label(top_frame)
 style.configure("T.Frame",bg="green")
 switch=tk.BooleanVar(value=False)
 def theme_switch():
-    if switch:
+    if switch.get():
         style.theme_use("classic")
     else:
         style.theme_use("clam")
