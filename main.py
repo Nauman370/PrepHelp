@@ -12,7 +12,12 @@ top_frame.pack(side="top",fill="x")
 hours_label=ttk.Label(top_frame)
 style.configure("T.Frame",bg="green")
 switch=tk.BooleanVar(value=False)
-theme_button=ttk.Checkbutton(top_frame,text="Switch Theme",variable=switch,)
+def theme_switch():
+    if switch:
+        style.theme_use("classic")
+    else:
+        style.theme_use("clam")
+theme_button=ttk.Checkbutton(top_frame,text="Switch Theme",variable=switch,command=theme_switch)
 
 theme_button.pack(side="right")
 theme_button=ttk.Button
